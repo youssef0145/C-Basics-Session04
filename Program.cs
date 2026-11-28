@@ -1,4 +1,6 @@
-﻿namespace assignment4
+﻿using System.Diagnostics;
+
+namespace assignment4
 {
     internal class Program
     {
@@ -47,15 +49,28 @@
             #region Q5
             //Write a method AddBonusPages(int pages) that adds 50 to pages. Call it with a variable
             //int pages = 400; and print pages afterward. What do you expect to see, and why?
-            int pages = 400;
-            AddBonusPages(pages);
-            Console.WriteLine(pages);
+            ////int pages = 400;
+            ////AddBonusPages(pages);
+            ////Console.WriteLine(pages);
 
-            static void AddBonusPages(int pages)
-            {
-                pages = pages + 50;//or pages += 50
-            }
+            ////static void AddBonusPages(int pages)
+            ////{
+            ////pages = pages + 50;//or pages += 50
+            ////}
             //the console print only 400 due to --> int is a value type, Adding 50 only modifies that copy inside the method, leaving the original pages variable in Main unchanged.
+            #endregion
+
+            #region Q6
+            //Write a method ApplyDiscount(double[] prices) that subtracts 5 from prices[0]. Call it with double[] prices = { 25.5, 40.0 };
+            //and print prices[0] afterward. What do you expect to see, and why?
+            double[] prices = { 25.5, 40.0 };
+            ApplyDiscount(prices);
+            Console.WriteLine(prices[0]);
+
+            static void ApplyDiscount(double[] prices)
+            {
+                prices[0] -= 5;
+            }
             #endregion
         }
     }
