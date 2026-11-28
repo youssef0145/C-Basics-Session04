@@ -127,14 +127,18 @@ namespace assignment4
             #region Q10
             //Write a method PrintBookInfo(string title, int pages = 300) where pages is optional.
             // Call it once with only a title, and once passing both a title and pages
-            PrintBookInfo("hello");
-            PrintBookInfo("hi",777);
-
+            ////PrintBookInfo("hello");
+            ////PrintBookInfo("hi",777);
 
             static void PrintBookInfo(string title, int pages = 300)
             {
                 Console.WriteLine($"title : {title},pages : {pages} ");
             }
+            #endregion
+
+            #region Q11
+            //Using the PrintBookInfo method from the question above, call it by naming the parameters, passing pages before title.
+            PrintBookInfo(pages: 2727, title: "merhaba");
             #endregion
         }
     }
