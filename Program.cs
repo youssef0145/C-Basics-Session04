@@ -63,14 +63,29 @@ namespace assignment4
             #region Q6
             //Write a method ApplyDiscount(double[] prices) that subtracts 5 from prices[0]. Call it with double[] prices = { 25.5, 40.0 };
             //and print prices[0] afterward. What do you expect to see, and why?
-            double[] prices = { 25.5, 40.0 };
-            ApplyDiscount(prices);
-            Console.WriteLine(prices[0]);
+            ////double[] prices = { 25.5, 40.0 };
+            ////ApplyDiscount(prices);
+            ////Console.WriteLine(prices[0]);
 
-            static void ApplyDiscount(double[] prices)
+            ////static void ApplyDiscount(double[] prices)
+            ////{
+            ////prices[0] -= 5;
+            ////}
+            //due to arrays are reference types, Passing the array passes a reference pointing to the same array in memory, so modifying prices[0] inside the method changes the original array in Main.
+            #endregion
+
+            #region Q7
+            //Rewrite the method from question 5 as AddBonusPagesByRef(ref int pages) using ref
+            //Call it and print pages afterward. How is the result different from question 5?
+            int pages = 400;
+            AddBonusPages(ref pages);
+            Console.WriteLine(pages);
+
+            static void AddBonusPages(ref int pages)
             {
-                prices[0] -= 5;
+            pages = pages + 50;//or pages += 50
             }
+            // 'ref' make it calling by reference instead of value
             #endregion
         }
     }
