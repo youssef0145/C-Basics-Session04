@@ -130,15 +130,28 @@ namespace assignment4
             ////PrintBookInfo("hello");
             ////PrintBookInfo("hi",777);
 
-            static void PrintBookInfo(string title, int pages = 300)
-            {
-                Console.WriteLine($"title : {title},pages : {pages} ");
-            }
+            ////static void PrintBookInfo(string title, int pages = 300)
+            ////{
+            ////    Console.WriteLine($"title : {title},pages : {pages} ");
+            ////}
             #endregion
 
             #region Q11
             //Using the PrintBookInfo method from the question above, call it by naming the parameters, passing pages before title.
-            PrintBookInfo(pages: 2727, title: "merhaba");
+            ////PrintBookInfo(pages: 2727, title: "merhaba");
+            #endregion
+
+            #region Q12
+            //Write a method PrintAllTitles(params string[] titles) that prints each title on its own line. Call it with three book titles.
+            PrintAllTitles("lion", "tiger", "wolf");
+
+            static void PrintAllTitles(params string[] titles)
+            {
+                foreach (string title in titles)
+                {
+                    Console.WriteLine(title);
+                }
+            }
             #endregion
         }
     }
