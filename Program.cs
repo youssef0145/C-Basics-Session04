@@ -104,25 +104,37 @@ namespace assignment4
             #region Q9
             //Write a method bool TryGetPrice(string title, out double price) that returns true and sets
             //price to 25.5 if title is "Clean Code", otherwise returns false and sets price to 0. Call it
-            if (TryGetPrice("clean code", out double price))
-                Console.WriteLine($"Book found! Price: {price}");
-            else
-                Console.WriteLine($"Book not found! Price: {price}");
+            ////if (TryGetPrice("clean code", out double price))
+            ////    Console.WriteLine($"Book found! Price: {price}");
+            ////else
+            ////    Console.WriteLine($"Book not found! Price: {price}");
 
-            static bool TryGetPrice(string title, out double price)
+            ////static bool TryGetPrice(string title, out double price)
+            ////{
+            ////    if (title == "clean code")
+            ////    {
+            ////        price = 25.5;
+            ////        return true;
+            ////    }
+            ////    else
+            ////    {
+            ////        price = 0;
+            ////        return false;
+            ////    }
+            ////}
+            #endregion
+
+            #region Q10
+            //Write a method PrintBookInfo(string title, int pages = 300) where pages is optional.
+            // Call it once with only a title, and once passing both a title and pages
+            PrintBookInfo("hello");
+            PrintBookInfo("hi",777);
+
+
+            static void PrintBookInfo(string title, int pages = 300)
             {
-                if (title == "clean code")
-                {
-                    price = 25.5;
-                    return true;
-                }
-                else
-                {
-                    price = 0;
-                    return false;
-                }
+                Console.WriteLine($"title : {title},pages : {pages} ");
             }
-
             #endregion
         }
     }
