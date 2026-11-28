@@ -36,12 +36,26 @@
 
             #region Q4
             //Write a method PrintBookTitle(string title) that prints "Book title: " + title. Call it with "Clean Code".
-            PrintBookTitle("clean code");
+            ////PrintBookTitle("clean code");
 
-            static void PrintBookTitle(string title)
+            ////static void PrintBookTitle(string title)
+            ////{
+            ////Console.WriteLine("Book title: " +title);
+            ////}
+            #endregion
+
+            #region Q5
+            //Write a method AddBonusPages(int pages) that adds 50 to pages. Call it with a variable
+            //int pages = 400; and print pages afterward. What do you expect to see, and why?
+            int pages = 400;
+            AddBonusPages(pages);
+            Console.WriteLine(pages);
+
+            static void AddBonusPages(int pages)
             {
-                Console.WriteLine("Book title: " +title);
+                pages = pages + 50;//or pages += 50
             }
+            //the console print only 400 due to --> int is a value type, Adding 50 only modifies that copy inside the method, leaving the original pages variable in Main unchanged.
             #endregion
         }
     }
