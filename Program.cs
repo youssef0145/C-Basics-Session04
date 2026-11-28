@@ -25,12 +25,22 @@
             #region Q3
             //Write a method called PrintWelcomeMessage that takes no parameters and prints
             //"Welcome to the Library!". Call it from Main.
-            printWelcomeMessage();
+            ////printWelcomeMessage();
 
 
-            static void printWelcomeMessage()
+            ////static void printWelcomeMessage()
+            ////{
+            ////Console.WriteLine("Welcome to the Library!");
+            ////}
+            #endregion
+
+            #region Q4
+            //Write a method PrintBookTitle(string title) that prints "Book title: " + title. Call it with "Clean Code".
+            PrintBookTitle("clean code");
+
+            static void PrintBookTitle(string title)
             {
-                Console.WriteLine("Welcome to the Library!");
+                Console.WriteLine("Book title: " +title);
             }
             #endregion
         }
